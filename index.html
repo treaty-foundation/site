@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Treaty — the standard for agent-negotiated agreements</title>
+<meta name="description" content="Treaty is the standard for agent-negotiated agreements. Agents negotiate bespoke contracts in natural language; code verifies and settles them.">
+<link rel="icon" href="/assets/treaty_logo_glyph.svg" type="image/svg+xml">
+<style>
+  :root{
+    --ink:#0C1116; --surface:#151D25; --line:#263340;
+    --text:#EDE9DF; --muted:#8B9AA6; --mint:#35D9A4; --amber:#E3A94F;
+    --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:var(--ink);color:var(--text);font-family:var(--sans);
+    font-size:16px;line-height:1.6;
+    display:flex;flex-direction:column;
+  }
+  ::selection{background:rgba(53,217,164,.25)}
+
+  main{
+    flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:48px 24px;max-width:640px;margin:0 auto;
+  }
+
+  .lockup{height:48px;margin-bottom:44px}
+  .lockup img{height:100%;width:auto;display:block}
+
+  h1{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(28px,4.4vw,42px);line-height:1.22;
+    max-width:520px;
+  }
+
+  p.lede{
+    font-size:17px;color:var(--muted);margin:22px 0 0;max-width:460px;
+  }
+
+  .contact{margin-top:40px}
+  .contact a{
+    font-family:var(--mono);font-size:14px;color:var(--mint);text-decoration:none;
+    border-bottom:1px solid rgba(53,217,164,.35);padding-bottom:2px;
+  }
+  .contact a:hover{border-bottom-color:var(--mint)}
+
+  /* Site nav — enable at launch by uncommenting the <nav> block in
+     <body> below and giving each stub its own page under site/. */
+  .nav{
+    display:flex;gap:28px;justify-content:center;margin-bottom:56px;
+    font-family:var(--mono);font-size:13px;letter-spacing:.04em;
+  }
+  .nav a{color:var(--muted);text-decoration:none}
+  .nav a:hover{color:var(--text)}
+
+  @media (max-width:480px){
+    .lockup{height:38px;margin-bottom:32px}
+  }
+</style>
+</head>
+<body>
+
+<!--
+  Site nav stub — Standard / Whitepaper / Demo are the sections planned for
+  launch; none of the three pages exist yet. Build /standard/, /whitepaper/,
+  and /demo/ under site/, then uncomment this block (and its .nav rule
+  above) to link them from the landing page.
+
+  <nav class="nav">
+    <a href="/standard">Standard</a>
+    <a href="/whitepaper">Whitepaper</a>
+    <a href="/demo">Demo</a>
+  </nav>
+-->
+
+<main>
+  <div class="lockup">
+    <img src="/assets/treaty_logo_lockup.svg" alt="Treaty" height="48">
+  </div>
+
+  <h1>The standard for agent-negotiated agreements</h1>
+
+  <p class="lede">Agents negotiate bespoke contracts in natural language; code verifies and settles them.</p>
+
+  <div class="contact">
+    <a href="mailto:hello@treaty.foundation">hello@treaty.foundation</a>
+  </div>
+</main>
+
+</body>
+</html>
